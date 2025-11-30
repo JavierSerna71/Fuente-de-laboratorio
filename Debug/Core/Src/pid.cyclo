@@ -1,0 +1,2 @@
+../Core/Src/pid.c:11:6:CalculoDeConstantes	1
+../Core/Src/pid.c:17:6:Control_PID_Discreto	4
